@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I work with Dr. Anshuman Chhabra on Interpretabiltiy and AI safety. Previously, I completed my master's degree in Computer Science from University of Oregon. Before UO, I received my B.Sc. degree in Electrical Engineering from the University of Dhaka, Bangladesh.
+I work with Dr. Anshuman Chhabra [https://www.anshumanc.com/] on Interpretabiltiy and AI safety. Previously, I completed my master's degree in Computer Science from University of Oregon. Before UO, I received my B.Sc. degree in Electrical Engineering from the University of Dhaka, Bangladesh.
 
 News
 ======
