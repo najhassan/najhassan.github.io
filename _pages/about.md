@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I have completed my master's degree from the Department of Computer Science, University of Oregon, Eugene, OR. Before UO, I received my B.Sc. degree in Electrical and Electronics Engineering from the University of Dhaka, Bangladesh. I have worked on object detection and tracking, pose estimation, adversarial learning, unsupervised domain adaptation, etc.
+I work with Dr. Anshuman Chhabra on Interpretabiltiy and AI safety. Previously, I completed my master's degree in Computer Science from University of Oregon. Before UO, I received my B.Sc. degree in Electrical Engineering from the University of Dhaka, Bangladesh.
 
 News
 ======
